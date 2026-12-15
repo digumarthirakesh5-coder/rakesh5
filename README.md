@@ -22,6 +22,6 @@ Welcome to my GitHub profile! I'm an enthusiastic AI & Data Science student pass
 Learning, experimenting, and building projects that solve real-world problems using AI and technology.
 
 📫 Connect With Me
-- GitHub: [My GitHub Profile]()
+- GitHub: [My GitHub Profile](https://github.com/digumarthirakesh5-coder)
 
 ⭐ Thanks for visiting my profile! Keep Learning, Keep Building!
